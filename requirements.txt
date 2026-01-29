@@ -1,0 +1,18 @@
+# === 1. Google 核心 (Native SDK & LangChain) ===
+google-genai
+langchain-google-genai
+
+# === 2. LangChain 框架 ===
+langchain
+langchain-community
+
+# === 3. RAG 資料處理 (PDF & Vector DB) ===
+pypdf
+faiss-cpu
+
+# === 4. UI 與 影像處理 ===
+flask
+pillow
+
+# === 5. 教學演示工具 ===
+ipykernel
